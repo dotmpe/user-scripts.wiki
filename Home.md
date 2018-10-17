@@ -35,6 +35,6 @@
 [5]: https://github.com/idank/explainshell/issues/4
 [6]: https://github.com/client9/shlib
 
-[7]: https://github.com/bvberkum/user-scripts/blob/master/CHANGELOG.md
+[7]: https://github.com/bvberkum/user-scripts/blob/r0.0/CHANGELOG.md
 
-[8]: dev/main.md
+[8]: main
