@@ -11,9 +11,7 @@ Immediate objectives:
 ## Status
 
 - Initial project setup, slightly unorganized docs
-- Code still in other repos, looking at dev and [ci] setup.
-
-[ci]: /doc/dev/ci.md
+- Code still in other repos, looking at dev and [ci](ci) setup.
 
 ## Overview
 
