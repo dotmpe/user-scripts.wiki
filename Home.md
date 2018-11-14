@@ -1,6 +1,29 @@
 # Bourne shell compatible scripts.
 
-[2018-08-24] Goal: shell history but better
+Primary objective: group sh-compat scripts together, in sensible modules,
+
+Secondary objective: provide configuration and transpilation scripts, create
+bash variants from sources, toggle features.
+
+Topics to cover:
+
+- Provisioning
+- Versioning
+- Packaging
+- Testing
+- Analysis
+- Distribution
+
+Composure uses AST to store metadata. Using vars and naming conventions seems
+like a good alternative to me.
+
+Distribution using vanilla GIT. Composure has no help here. 
+
+Goals that can coincide with project objects:
+
+- [2018-08-24] Goal: shell history but better
+- Provide a GIT (plus other modern SCM) framework for code versioning workflows
+- 
 
 # Req'ments
 1. record shell scripts like a bookmark collection
