@@ -1,12 +1,15 @@
 # Main Dev Doc
 
+
+
+
 Immediate objectives:
 
-- record script body under ID (using some key/value store CLi client)
+- record script body under ID (using some key/value store CLI client)
 - record script executions (idem ditto)
 
-* Bourne shell compatible dist.
-  But building all dev/build components out of Bash, Dash compat.
+* Bourne shell compatible dist. But building all dev/build components out of
+  Bash, Dash compat.
 
 ## Status
 
@@ -15,13 +18,18 @@ Immediate objectives:
 
 ## Overview
 
-- [tasks](todo.txt), .done.txt
+- [tasks](/todo.txt), .done.txt
 - ``test/*.sh`` to maintain project for now
 - ``build/*.sh`` later for env init, profile
-- ``src/sh`` for source probably
+- ``src/sh`` for source
 - ``dist/sh`` etc. perhaps
 
 ## Static analysis
+
+Objectives:
+- Find prerequisite commands (possibly resolve some vars like '$ggrep' etc.)
+- Trace variable usage (possibly handle compound AST words, ie. "dynamic" Id's)
+- Analyze routine complexity, gather other stats.
 
 ### bashlex
 idank/bashlex (Python, used by explainshell.com) was less than satisfactory on
@@ -52,3 +60,18 @@ extended with an initial CLI
 <https://github.com/bvberkum/oil/tree/feature/ast-visitor-cli>
 
 Based initial project skeleton setup somewhat on that from Oil as well.
+
+### TODO
+* TODO: https://github.com/ok-borg/borg
+
+
+## Code formatting
+
+### Formatting
+Shellcheck is used to keep common issues out, but it by default is rather
+zealous. The following directives should be disabled globally (using
+``SHELCHECK_OPTS`` env), while [other issues can be disabled locally or per file](1).
+
+#include-literal: tools/init.. env..
+
+[1]: https://github.com/koalaman/shellcheck/wiki/Ignore
