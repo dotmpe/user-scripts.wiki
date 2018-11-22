@@ -1,9 +1,11 @@
 # Main Dev Doc
 
+- Design in main doc still ongoing.
+
+-
 
 
-
-Immediate objectives:
+- Immediate objectives:
 
 - record script body under ID (using some key/value store CLI client)
 - record script executions (idem ditto)
@@ -24,7 +26,11 @@ Immediate objectives:
 - ``src/sh`` for source
 - ``dist/sh`` etc. perhaps
 
+2018-10-17
+
 ## Static analysis
+
+2018-11-14
 
 Objectives:
 - Find prerequisite commands (possibly resolve some vars like '$ggrep' etc.)

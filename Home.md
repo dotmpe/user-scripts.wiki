@@ -1,6 +1,7 @@
 # Bourne shell compatible scripts.
 
 Primary objective: group sh-compat scripts together, in sensible modules,
+and provide for distribution mechanism.
 
 Secondary objective: provide configuration and transpilation scripts, create
 bash variants from sources, toggle features.
@@ -14,16 +15,25 @@ Topics to cover:
 - Analysis
 - Distribution
 
-Composure uses AST to store metadata. Using vars and naming conventions seems
-like a good alternative to me.
+# Log (recent first)
 
-Distribution using vanilla GIT. Composure has no help here. 
+- [2018-11-20] Favor standards beside Sh, ie. cpp, make, readline, m4,
+  configure. Avoid locking into package (ie. bashisms). Maybe do evaluation and
+  write up specs of one of those, for now have added main points of eval of th
+  e `cpp` </doc/dev/pre-processor>.
 
-Goals that can coincide with project objects:
+- [2018-11-14] Made some more design points, working on tooling setup and docs
+  structure a bit. Some initial design points:
 
-- [2018-08-24] Goal: shell history but better
-- Provide a GIT (plus other modern SCM) framework for code versioning workflows
-- 
+  - Distribution using vanilla GIT. Composure has no help here. Maybe use VC
+    abstraction (at some point).
+  - Composure uses AST to store metadata. Using vars and naming conventions seems
+    like a good alternative to me.
+  - Provide a GIT (plus other modern SCM) framework for code versioning workflows
+
+- TODO: Have a gander at <https://github.com/timurb/shell-test-frameworks>
+- [2018-10-17] Committed intial "Home" doc.
+- [2018-08-24] Shell history but better:
 
 # Req'ments
 1. record shell scripts like a bookmark collection
