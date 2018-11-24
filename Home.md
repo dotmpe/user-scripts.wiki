@@ -17,10 +17,15 @@ Topics to cover:
 
 # Log (recent first)
 
+- [2018-11-24] TODO: have a look at ok-borg
+  <https://github.com/ok-borg/borg>
+  Search and save shell snippets without leaving your terminal
+- [2018-11-23] Sorting objectives per U-S lib in [[Features]] and
+  ``doc/<wiki-name>.md``.
 - [2018-11-20] Favor standards beside Sh, ie. cpp, make, readline, m4,
   configure. Avoid locking into package (ie. bashisms). Maybe do evaluation and
-  write up specs of one of those, for now have added main points of eval of th
-  e `cpp` </doc/dev/pre-processor>.
+  write up specs of one of those, for now have added main points of eval of
+  the `cpp` </doc/dev/pre-processor>.
 
 - [2018-11-14] Made some more design points, working on tooling setup and docs
   structure a bit. Some initial design points:
@@ -33,17 +38,7 @@ Topics to cover:
 
 - TODO: Have a gander at <https://github.com/timurb/shell-test-frameworks>
 - [2018-10-17] Committed intial "Home" doc.
-- [2018-08-24] Shell history but better:
-
-# Req'ments
-1. record shell scripts like a bookmark collection
-2. auto-determine dependencies and prerequisite settings (static analysis)
-3. record execution and context, track when/where/what has run per user (for
-   some selected subset of scripts)
-4. assemble CLI tools from collection subsets (ie. by prefix, metadata, host, etc.)
-5. distribute collection using existing code VCS
-6. code client in shell or compiled distributable, provide server with REST.
-   Wrap it up by providing containerized dist.
+- [2018-08-24] [[Shell history]] but better.
 
 - Recent updates: [ChangeLog][7]
 - Planning and progress: [Dev Docs][8]
