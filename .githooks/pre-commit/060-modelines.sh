@@ -43,7 +43,7 @@ _060_stat=
 
   done
 
-  : "${CMD:=$(basename "$0" .sh)}"
+  : "${CMD:=$(basename -- "$0" .sh)}"
   test $step -gt $(( $pass_cnt + $fail_cnt )) ||
     $LOG "warn" "$CMD" "No staged files to check!" "$step <= $(( $pass_cnt + $fail_cnt ))"
 
@@ -57,4 +57,3 @@ _060_stat=
 } | head -n ${max_lines_per_check}
 
 # Derive: 005-check-sidebar-cat.sh
-# Copy: U-S:

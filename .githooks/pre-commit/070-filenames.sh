@@ -74,7 +74,7 @@ EOF
 
 done
 
-: "${CMD:=$(basename "$0" .sh)}"
+: "${CMD:=$(basename -- "$0" .sh)}"
 test $step -gt $(( $pass_cnt + $fail_cnt )) ||
   $LOG "warn" "$CMD" "No staged files to check!"
 
