@@ -9,3 +9,5 @@ Shell history but better.
 5. distribute collection using existing code VCS
 6. code client in shell or compiled distributable, provide server with REST.
    Wrap it up by providing containerized dist.
+
+###### Category: Goals

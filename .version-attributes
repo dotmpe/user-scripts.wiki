@@ -1,0 +1,6 @@
+Id: user-scripts-docs-2018a
+Symbol: U-s-wiki
+Description: Documentation hub for User-Scripts [U-s] and others [U-s-inc, U-c, GV]
+Long-Description: Standalone body of texts, Wiki (file) naming setup. Some file dependency on User-Script super project, with which is shares its entire project setup including tasks but excluding ChangeLog. Don't forget to read the About.
+Script-Init: git hooks install
+Script-Deinit: git hooks uninstall

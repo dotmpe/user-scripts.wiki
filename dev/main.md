@@ -34,6 +34,15 @@ Shellcheck is used to keep common issues out, but it by default is rather
 zealous. The following directives should be disabled globally (using
 ``SHELCHECK_OPTS`` env), while [other issues can be disabled locally or per file](1).
 
+### Transliterations
+A type of pre-processing (static processing) on scripts but with (in case of
++U_s) limited rewritten parts. Ie. like Bats preprocess.
+
+###
+- Includes some dynamic c
+- Dynamic evaluation for sets of functions first used for std-stack.
+
+
 #include-literal: tools/init.. env..
 
 [1]: https://github.com/koalaman/shellcheck/wiki/Ignore

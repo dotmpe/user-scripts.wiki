@@ -48,6 +48,45 @@ https://stackoverflow.com/questions/6683925/ignore-invalid-directives-in-cpp
 <https://stackoverflow.com/questions/396644/replacements-for-the-c-preprocessor>
   You can use PHP as a C preprocessor. The advantages are:
 
-
 Use cppinternals to build your own c preproc (in c):
   <https://gcc.gnu.org/onlinedocs/cppinternals/>
+
+See [[sentinel lines]] for generic syntax and overlap with other
+use for generic, comment or otherwise quoted embedded Ids, directives,
+etc.
+
+Sentinels are one way for easy static (pre) processors. Other forms require more
+advanced parsing, but offer the benefit of better integration ie. use field
+specs / values locally, and support formats without comments.
+
+M4 can expand any tag, and takes parameters, ie. simple and variadic macro.
+Its ID's and concepts, like Make, are rooted in C(++) though.
+
+There are some formats though that cannot or barely handle comments. JSON, and
+XML, markdown, come to mind. Many config formats and older scripting languages
+e.g. SQL handle comments with all kinds of line leaders.
+
+But for those without, some preproc may be preferred to avoid things like:
+
+```markdown
+[//]: # (test test test)
+```
+
+```markdown
+{
+...
+"comment": "test test test",
+...
+}
+```
+
+However, that would add an additional source unwrap/translit and move file
+content to another filename extension. Which can be bothersome. Enter parallel
+storage, solution with benefits but other down-sides;
+same preproc requirement but can be done on the fly and with regular source,
+however needs syncing with source.
+
+So M4 is an option, if its expressions allow for sufficient extensible control.
+Otherwise a or any custom Bash script would do as well, just not as efficient.
+
+###### Category: Initial

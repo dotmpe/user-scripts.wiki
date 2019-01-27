@@ -4,7 +4,7 @@ Primary objective: group sh-compat scripts together, in sensible modules,
 and provide for distribution mechanism.
 
 Secondary objective: provide configuration and transpilation scripts, create
-bash variants from sources, toggle features.
+Bash variants from sources, toggle features.
 
 Topics to cover:
 
@@ -17,9 +17,7 @@ Topics to cover:
 
 # Log (recent first)
 
-- [2018-11-24] TODO: have a look at ok-borg
-  <https://github.com/ok-borg/borg>
-  Search and save shell snippets without leaving your terminal
+- [2019-01-26] Started notes on sentinels for pre-processing.
 - [2018-11-23] Sorting objectives per U-S lib in [[Features]] and
   ``doc/<wiki-name>.md``.
 - [2018-11-20] Favor standards beside Sh, ie. cpp, make, readline, m4,
