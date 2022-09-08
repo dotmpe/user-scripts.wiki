@@ -1,7 +1,24 @@
 # Continuous Integration
 
-Current CI scripts run checks and tests.
+I'm not actively monitoring a CI setup atm.
+
+CI especially has lots of confused "solutions" and partially implemented ideas now with bitrot, and maintaining builds was possible but not much fun.
+Plus the cloud-build has gone as well.
+
+I've completely lost the focus on simultaneously making this a package of shell support libraries with some Docker-base CI setup around/besides it.
+And the need to test+report. At least for the time being.
+
+As I've already been doing, I'll probably setup +X-CI for that instead for dev.
+Not going to remove *all* `tools/ci` bits now here.
+Just moved the slight vaporware (*Spec Outline*) into dev doc here for until that all this settles.
+Moved the project back from feature/docker-ci to dev-line and ready for new dev releases with other focus.
+
+This project ran at Travis CI, but that is long closed for OSS iirc.
+Current CI scripts last ran there, all the checks and tests.
 No reports, but stdout/err log.
+
+Later will need to see about new GitHub pipelines and other cloud-build offerings.
+
 
 ## Background
 CI scripts should be used before commit, but a local environment will not

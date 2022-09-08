@@ -1,4 +1,4 @@
-# Main Dev Doc
+# Main Dev Doc                                               **+U-s Dev Docs**
 
 - Design in main doc still ongoing.
 - Probably consolidate all CI/CD and shell script dev related logs into
@@ -15,7 +15,19 @@
 ## Status
 
 - Initial project setup, slightly unorganized docs
-- Code still in other repos, looking at dev and [ci](ci) setup.
+  Long backlog in main-project TODO.tx.
+- Much code still in other repos.
+- A lot done first at [ci](ci) setup. [2019]
+  But support tooling has not been progressing to satisfaction,
+  CI builds went flat after Travis closed OSS builds.
+- After much thinking also concluded I need something like `make`, to resolve all settings and 'facts' during specific phases of a build.
+- Many little updates to libs done through the years.
+- Moved focus to more elementary user-shell support in *User-Conf* project
+  first
+  [+U-c][1].
+
+
+[1]: https://github.com/dotmpe/user-conf
 
 ## Overview
 

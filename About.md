@@ -8,5 +8,5 @@ Please mind `.githooks` rules:
 git hooks install
 ```
 
-Dont forget to categorize new articles, ie. in the [[Sidebar]], or add a category line.
+Don't forget to categorize new articles, ie. in the [[Sidebar]], or add a category line.
 Use the source Luke!

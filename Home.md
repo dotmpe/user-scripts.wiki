@@ -35,7 +35,7 @@ Topics to cover:
   - Provide a GIT (plus other modern SCM) framework for code versioning workflows
 
 - TODO: Have a gander at <https://github.com/timurb/shell-test-frameworks>
-- [2018-10-17] Committed intial "Home" doc.
+- [2018-10-17] Committed initial "Home" doc.
 - [2018-08-24] [[Shell history]] but better.
 
 - Recent updates: [ChangeLog][7]

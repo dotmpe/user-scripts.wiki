@@ -1,4 +1,4 @@
-# git-versioning
+# git-versioning                                                    **GitVer**
 Has it's own docs, but minimally
 <https://github.com/bvberkum/git-versioning/blob/master/ReadMe.rst>
 
